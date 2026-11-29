@@ -1,4 +1,3 @@
-
 # Galería Chocca — E-commerce & Retail Management Platform
 
 Backend platform designed and developed for a real clothing business in Peru, integrating e-commerce, inventory management, order processing, and retail operations into a centralized system.
